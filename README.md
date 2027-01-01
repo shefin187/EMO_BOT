@@ -1,4 +1,4 @@
-# 🌿 Serenity — AI Mental Health Companion
+# 🌿 EMO_BOT — AI Mental Health Companion
 
 > A compassionate mental health check-in bot built with **LangChain + Google Gemini**, featuring **persistent memory**, a **RAG knowledge system**, and a beautiful web UI.
 
